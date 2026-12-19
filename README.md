@@ -1,14 +1,17 @@
 # C Programming Lab Work
 
-This repository contains the C programming exercises completed for the BCA course
-at Lalitpur Engineering College.
+![Language](https://img.shields.io/badge/Language-C-blue)
+![Course](https://img.shields.io/badge/Course-BCA-brightgreen)
 
-## Repository Structure
+A collection of C programming exercises completed for the BCA course at
+Lalitpur Engineering College.
+
+## Project Structure
 
 | Directory | Description |
 | --- | --- |
-| [`lab1`](lab1/) | Basic input/output and arithmetic programs |
-| [`lab2`](lab2/) | Additional calculations and problem-solving exercises |
+| [`lab1/`](lab1/) | Basic input/output and arithmetic programs |
+| [`lab2/`](lab2/) | Calculations and problem-solving exercises |
 
 ## Lab Exercises
 
@@ -18,9 +21,9 @@ at Lalitpur Engineering College.
 | --- | --- |
 | [`main.c`](lab1/main.c) | Add two integers |
 | [`fang.c`](lab1/fang.c) | Perform arithmetic operations on two numbers |
-| [`soul.c`](lab1/soul.c) | Calculate the area and perimeter of a rectangle |
-| [`death.c`](lab1/death.c) | Calculate the area and perimeter of a circle |
-| [`mine.c`](lab1/mine.c) | Convert temperature from Celsius to Fahrenheit |
+| [`soul.c`](lab1/soul.c) | Calculate a rectangle's area and perimeter |
+| [`death.c`](lab1/death.c) | Calculate a circle's area and perimeter |
+| [`mine.c`](lab1/mine.c) | Convert Celsius to Fahrenheit |
 | [`gg.c`](lab1/gg.c) | Swap two numbers |
 | [`myriad.c`](lab1/myriad.c) | Display personal and college information |
 
@@ -30,19 +33,48 @@ at Lalitpur Engineering College.
 | --- | --- |
 | [`average.c`](lab2/average.c) | Calculate the average of five numbers |
 | [`calender.c`](lab2/calender.c) | Convert days into weeks, months, and years |
-| [`root.c`](lab2/root.c) | Calculate the square and cube of a number |
+| [`root.c`](lab2/root.c) | Calculate a number's square and cube |
 | [`si.c`](lab2/si.c) | Calculate simple interest |
-| [`student.c`](lab2/student.c) | Calculate total marks, average, and percentage |
+| [`student.c`](lab2/student.c) | Calculate total, average, and percentage marks |
 
-## Compiling and Running
+## Requirements
 
-Make sure GCC is installed. From the repository root, compile a source file and
-run the generated executable.
+- Windows
+- GCC compiler
+- PowerShell or Command Prompt
+
+Check that GCC is installed:
 
 ```powershell
-gcc lab1/{file}.c -o lab1/{file}.exe
-.\lab*\{file}.exe
+gcc --version
 ```
 
-Repeat the same process for another exercise by replacing the source and output
-paths.
+## Compile and Run
+
+Open a terminal in the repository root.
+
+### Lab 1 example
+
+```powershell   
+gcc lab1\main.c -o lab1\main.exe
+.\lab1\main.exe
+```
+
+### Lab 2 example
+
+```powershell
+gcc lab2\average.c -o lab2\average.exe
+.\lab2\average.exe
+```
+
+Replace `main.c` or `average.c` with another source file to compile a different
+exercise.
+
+## Author
+
+**Gantavya Dawadi**
+
+## Notes
+
+- Source files use the `.c` extension.
+- Precompiled Windows executables (`.exe`) are also included in each lab folder.
